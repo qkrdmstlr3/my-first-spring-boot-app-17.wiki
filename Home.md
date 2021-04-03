@@ -48,7 +48,7 @@ chore: 환경설정 파일
     - kind만 수정하는 api > 병준
         - PATCH /dog/kind
     - 진료기록 추가하는 api > 은식
-        - PATCH /dog/record
+        - PATCH /dog/records
     - 존재하지 않을경우 xxx http status리턴
         - HTTP STATUS : 404
     -진료기록 변경

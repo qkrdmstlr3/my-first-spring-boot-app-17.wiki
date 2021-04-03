@@ -33,18 +33,18 @@ chore: 환경설정 파일
 
 - 강아지 조회 4
     - name > 우철
-        - GET /name
+        - GET /dog/name/{name}
     - ownerName > 병준
-        - GET /ownerName
+        - GET /dog/ownerName/{ownerName}
     - ownerPhoneNumber > 은식
-        - GET /ownerPhoneNumber
+        - GET /dog/ownerPhoneNumber/{ownerPhoneNumber}
     - 위에 세개 전부 > 제령
-        - GET /name/ownerName/ownerPhoneNumber
+        - GET /dog/all/{name}/{ownerName}/{ownerPhoneNumber}
 
 - 강아지 정보 수정 3
     - 강아지 정보 통째로 덮어쓰는 api > 우철
         - 안 들어온 정보는 유지
-        - PATCH /dog
+        - PATCH /dog/all
     - kind만 수정하는 api > 병준
         - PATCH /dog/kind
     - 진료기록 추가하는 api > 은식

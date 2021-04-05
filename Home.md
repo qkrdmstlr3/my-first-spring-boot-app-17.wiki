@@ -44,11 +44,11 @@ chore: 환경설정 파일
 - 강아지 정보 수정 3
     - 강아지 정보 통째로 덮어쓰는 api > 우철
         - 안 들어온 정보는 유지
-        - PATCH /dogs/all/name/{name}
+        - PATCH /dogs/all/name/{name}/ownerName/{ownerName}/ownerPhoneNumber/{ownerPhoneNumber}
     - kind만 수정하는 api > 병준
-        - PATCH /dogs/kind/name/{name}
+        - PATCH /dogs/kind/name/{name}/ownerName/{ownerName}/ownerPhoneNumber/{ownerPhoneNumber}
     - 진료기록 추가하는 api > 은식
-        - PATCH /dogs/records/name/{name}
+        - PATCH /dogs/records/name/{name}/ownerName/{ownerName}/ownerPhoneNumber/{ownerPhoneNumber}
     - 존재하지 않을경우 xxx http status리턴
         - HTTP STATUS : 404
     -진료기록 변경

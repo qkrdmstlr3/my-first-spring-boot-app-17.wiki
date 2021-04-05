@@ -27,7 +27,7 @@ chore: 환경설정 파일
 
 
 - api > 
-- 강아지 등록
+- 강아지 등록 > 제비뽑기에서 진 은식
     - HTTP STATUS : 409
     - POST /dogs
 
